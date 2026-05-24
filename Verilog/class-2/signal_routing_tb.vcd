@@ -1,0 +1,44 @@
+$date
+	Fri Dec 20 10:21:03 2024
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module signal_routing_tb $end
+$var wire 100 ! out2 [99:0] $end
+$var wire 100 " out1 [99:0] $end
+$var reg 1 # c $end
+$var reg 100 $ data_in [99:0] $end
+$scope module uut $end
+$var wire 1 # c $end
+$var wire 100 % data_in [99:0] $end
+$var reg 100 & out1 [99:0] $end
+$var reg 100 ' out2 [99:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 '
+b10 &
+b10 %
+b10 $
+0#
+b10 "
+b0 !
+$end
+#10
+b11 !
+b11 '
+b0 "
+b0 &
+1#
+b11 $
+b11 %
+#20

@@ -1,0 +1,45 @@
+$date
+	Thu Jan  9 15:01:16 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module smart_tb $end
+$var wire 1 ! light $end
+$var wire 1 " fan $end
+$var reg 1 # bad_air $end
+$var reg 1 $ dark $end
+$var reg 1 % manual_fan $end
+$var reg 1 & manual_light $end
+$scope module uut $end
+$var wire 1 # bad_air $end
+$var wire 1 $ dark $end
+$var wire 1 " fan $end
+$var wire 1 ! light $end
+$var wire 1 % manual_fan $end
+$var wire 1 & manual_light $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0&
+0%
+0$
+0#
+0"
+0!
+$end
+#20
+1!
+1$
+#40
+1&
+0$
+#60

@@ -1,0 +1,169 @@
+$date
+	Sat Feb  8 18:42:17 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module FSM_templete_tb $end
+$var wire 1 ! z $end
+$var reg 1 " clk $end
+$var reg 1 # in $end
+$var reg 1 $ rst $end
+$scope module uut $end
+$var wire 1 " clk $end
+$var wire 1 # in $end
+$var wire 1 $ rst $end
+$var parameter 4 % A $end
+$var parameter 4 & B $end
+$var parameter 4 ' C $end
+$var parameter 4 ( D $end
+$var parameter 4 ) E $end
+$var parameter 4 * F $end
+$var parameter 4 + G $end
+$var parameter 32 , Y $end
+$var reg 4 - nstate [3:0] $end
+$var reg 4 . pstate [3:0] $end
+$var reg 1 ! z $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b100000 ,
+b110 +
+b101 *
+b100 )
+b11 (
+b10 '
+b1 &
+b0 %
+$end
+#0
+$dumpvars
+bx .
+bx -
+1$
+x#
+0"
+x!
+$end
+#10
+0!
+b0x -
+b0 .
+1"
+#20
+b1 -
+0"
+1#
+0$
+#30
+b10 -
+b1 .
+1"
+#40
+b11 -
+0"
+0#
+#50
+b110 -
+b11 .
+1"
+#60
+b101 -
+0"
+1#
+#70
+b10 -
+b101 .
+1"
+#80
+1!
+b0 -
+0"
+0#
+#90
+0!
+b0 .
+1"
+#100
+0"
+#110
+1"
+#120
+0"
+#130
+1"
+#140
+0"
+#150
+1"
+#160
+0"
+#170
+1"
+#180
+0"
+#190
+1"
+#200
+0"
+#210
+1"
+#220
+0"
+#230
+1"
+#240
+0"
+#250
+1"
+#260
+0"
+#270
+1"
+#280
+0"
+#290
+1"
+#300
+0"
+#310
+1"
+#320
+0"
+#330
+1"
+#340
+0"
+#350
+1"
+#360
+0"
+#370
+1"
+#380
+0"
+#390
+1"
+#400
+0"
+#410
+1"
+#420
+0"
+#430
+1"
+#440
+0"
+#450
+1"
+#460
+0"
+#470
+1"
+#480
+0"

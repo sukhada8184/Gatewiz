@@ -1,0 +1,72 @@
+#! /opt/homebrew/Cellar/icarus-verilog/12.0/bin/vvp
+:ivl_version "12.0 (stable)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision - 12;
+:vpi_module "/opt/homebrew/Cellar/icarus-verilog/12.0/lib/ivl/system.vpi";
+:vpi_module "/opt/homebrew/Cellar/icarus-verilog/12.0/lib/ivl/vhdl_sys.vpi";
+:vpi_module "/opt/homebrew/Cellar/icarus-verilog/12.0/lib/ivl/vhdl_textio.vpi";
+:vpi_module "/opt/homebrew/Cellar/icarus-verilog/12.0/lib/ivl/v2005_math.vpi";
+:vpi_module "/opt/homebrew/Cellar/icarus-verilog/12.0/lib/ivl/va_math.vpi";
+S_0x141904ec0 .scope module, "smart_tb" "smart_tb" 2 3;
+ .timescale -12 -12;
+v0x141915550_0 .var "bad_air", 0 0;
+v0x141915600_0 .var "dark", 0 0;
+v0x141915690_0 .net "fan", 0 0, L_0x141915ac0;  1 drivers
+v0x141915740_0 .net "light", 0 0, L_0x141915970;  1 drivers
+v0x1419157f0_0 .var "manual_fan", 0 0;
+v0x1419158c0_0 .var "manual_light", 0 0;
+S_0x141905030 .scope module, "uut" "smart_system" 2 7, 3 1 0, S_0x141904ec0;
+ .timescale -12 -12;
+    .port_info 0 /INPUT 1 "dark";
+    .port_info 1 /INPUT 1 "bad_air";
+    .port_info 2 /INPUT 1 "manual_light";
+    .port_info 3 /INPUT 1 "manual_fan";
+    .port_info 4 /OUTPUT 1 "light";
+    .port_info 5 /OUTPUT 1 "fan";
+L_0x141915970 .functor OR 1, v0x141915600_0, v0x1419158c0_0, C4<0>, C4<0>;
+L_0x141915ac0 .functor OR 1, v0x141915550_0, v0x1419157f0_0, C4<0>, C4<0>;
+v0x141904c10_0 .net "bad_air", 0 0, v0x141915550_0;  1 drivers
+v0x141915170_0 .net "dark", 0 0, v0x141915600_0;  1 drivers
+v0x141915210_0 .net "fan", 0 0, L_0x141915ac0;  alias, 1 drivers
+v0x1419152a0_0 .net "light", 0 0, L_0x141915970;  alias, 1 drivers
+v0x141915340_0 .net "manual_fan", 0 0, v0x1419157f0_0;  1 drivers
+v0x141915420_0 .net "manual_light", 0 0, v0x1419158c0_0;  1 drivers
+    .scope S_0x141904ec0;
+T_0 ;
+    %vpi_call 2 15 "$dumpfile", "smart_tb.vcd" {0 0 0};
+    %vpi_call 2 16 "$dumpvars", 32'sb00000000000000000000000000000000, S_0x141904ec0 {0 0 0};
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x141915600_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x141915550_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x1419157f0_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x1419158c0_0, 0, 1;
+    %delay 20, 0;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v0x141915600_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x141915550_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x1419157f0_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x1419158c0_0, 0, 1;
+    %delay 20, 0;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x141915600_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x141915550_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x1419157f0_0, 0, 1;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v0x1419158c0_0, 0, 1;
+    %delay 20, 0;
+    %end;
+    .thread T_0;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "smart_tb.v";
+    "./smart.v";
